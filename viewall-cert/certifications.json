@@ -1,59 +1,44 @@
 [
   {
-    "name": "Google IT Support",
-    "desc": "Completed Google IT Support Certification from Coursera.",
-    "image": "google-it",
+    "name": "Digital Literacy Quiz",
+    "desc": "Completed Digital Literacy Quiz",
+    "image": "aadi",
+    "category": "softskills",
+    "link": "#"
+  },
+  {
+    "name": "Infosys Course Completion",
+    "desc": "Completed Infosys Certification Course",
+    "image": "mckinsey",
     "category": "technical",
-    "link": "https://coursera.org/verify/12345"
+    "link": "#"
   },
   {
-    "name": "Python for Everybody",
-    "desc": "Beginner to advanced Python programming specialization.",
-    "image": "python-everybody",
+    "name": "HackerRank Certification",
+    "desc": "Certified by HackerRank",
+    "image": "genai-link",
     "category": "technical",
-    "link": "https://coursera.org/verify/abcd1234"
+    "link": "#"
   },
   {
-    "name": "Soft Skills for Engineers",
-    "desc": "Communication, teamwork, and leadership training.",
-    "image": "soft-skills",
-    "category": "softskills",
-    "link": "https://example.com/softskills-certificate"
-  },
- 
-  {
-    "name": "Time Management Mastery",
-    "desc": "Time and productivity strategies from Udemy.",
-    "image": "time-mgmt",
-    "category": "softskills",
-    "link": "https://udemy.com/certificate/xyz789"
+    "name": "Deloitte Certification",
+    "desc": "Completed Deloitte Certification Program",
+    "image": "nptel",
+    "category": "technical",
+    "link": "#"
   },
   {
-    "name": "Time Management Mastery",
-    "desc": "Time and productivity strategies from Udemy.",
-    "image": "time-mgmt",
-    "category": "softskills",
-    "link": "https://udemy.com/certificate/xyz789"
+    "name": "TATA Forage Certification",
+    "desc": "Completed TATA Forage Virtual Experience",
+    "image": "arvrcert",
+    "category": "technical",
+    "link": "#"
   },
   {
-    "name": "Time Management Mastery",
-    "desc": "Time and productivity strategies from Udemy.",
-    "image": "time-mgmt",
-    "category": "softskills",
-    "link": "https://udemy.com/certificate/xyz789"
-  },
-  {
-    "name": "Time Management Mastery",
-    "desc": "Time and productivity strategies from Udemy.",
-    "image": "time-mgmt",
-    "category": "softskills",
-    "link": "https://udemy.com/certificate/xyz789"
-  },
-  {
-    "name": "AI for Everyone",
-    "desc": "Basics of AI and real-world applications.",
-    "image": "ai-for-everyone",
+    "name": "ESTIC 2025",
+    "desc": "Certification of Participation in ESTIC 2025",
+    "image": "guvi",
     "category": "others",
-    "link": "https://coursera.org/verify/ai123"
+    "link": "#"
   }
 ]
