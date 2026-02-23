@@ -1,0 +1,65 @@
+[
+  {
+    "name": "StudyMega",
+    "desc": "StudyMega.  Built using React ",
+    "image": "notystackandroid",
+    "category": "Mernstack projects",
+    "links": {
+      "view": "https://github.com/2128Aditya/StudyMega",
+      "code": "https://github.com/2128Aditya/StudyMega"
+    }
+  },
+
+    {
+    "name": "Portfolio Website",
+    "desc": "Personal Portfolio Website. Don't Need Much Info About It, Just Scroll Down. You're Here Only!",
+    "image": "portfolio1",
+    "category": "Mernstack projects",
+    "links": {
+      "view": "https://github.com/2128Aditya/Aditya_professional_proto",
+      "code": "https://github.com/2128Aditya/Aditya_professional_proto"
+    }
+  },
+  {
+    "name": "PrepStreak",
+    "desc": "This is My internship Project using Unity engine.",
+    "image": "templeweb",
+    "category": "AI and Backend projects",
+    "links": {
+      "view": "https://dailyprep-gq81.onrender.com",
+      "code": "hhttps://github.com/2128Aditya/PrepStreak"
+    }
+  },
+    {
+    "name": "Utkarsh",
+    "desc": " BBDU Annual fest website ",
+    "image": "aichat",
+    "category": "Mernstack projects",
+    "links": {
+      "view": "https://bbd-utkarsh.org",
+      "code": "https://github.com/2128Aditya/Utkarsh_2026"
+    }
+  },
+    {
+    "name": "LocalBoost",
+    "desc": "Grow your business online",
+    "image": "sppuprepandroid",
+    "category": "Ongoing Projects",
+    "links": {
+      "view": "https://github.com/2128Aditya/Localboost",
+      "code": "https://github.com/2128Aditya/Localboost"
+    }
+  },
+  
+
+  {
+    "name": "Upcoming Project",
+    "desc": "ABNS:This project is not yet started.",
+    "image": "templeweb",
+    "category": "Web",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  }
+]

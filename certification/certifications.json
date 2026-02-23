@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Digital Literacy Quiz",
+    "desc": "Completed Digital Literacy Quiz",
+    "image": "aadi",
+    "category": "softskills",
+    "link": "#"
+  },
+  {
+    "name": "Infosys Course Completion",
+    "desc": "Completed Infosys Certification Course",
+    "image": "mckinsey",
+    "category": "technical",
+    "link": "#"
+  },
+  {
+    "name": "HackerRank Certification",
+    "desc": "Certified by HackerRank",
+    "image": "genai-link",
+    "category": "technical",
+    "link": "#"
+  },
+  {
+    "name": "Deloitte Certification",
+    "desc": "Completed Deloitte Certification Program",
+    "image": "nptel",
+    "category": "technical",
+    "link": "#"
+  },
+  {
+    "name": "TATA Forage Certification",
+    "desc": "Completed TATA Forage Virtual Experience",
+    "image": "arvrcert",
+    "category": "technical",
+    "link": "#"
+  },
+  {
+    "name": "ESTIC 2025",
+    "desc": "Certification of Participation in ESTIC 2025",
+    "image": "guvi",
+    "category": "others",
+    "link": "#"
+  }
+]
